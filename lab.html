@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Тренажёр распознавания мошенничества и локальный анализатор энтропии паролей.">
+  <title>Лаборатория — КиберКомпас</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js" defer></script>
+  <script src="js/lab.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="КиберКомпас — На главную">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            <polygon points="12 8 14.2 12 12 16 9.8 12 12 8"/>
+          </svg>
+        </span>
+        <span>КиберКомпас</span>
+      </a>
+
+      <nav id="nav-menu" class="nav-links" aria-label="Основная навигация">
+        <a href="index.html">Главная</a>
+        <a href="threats.html">Угрозы 2025–2026</a>
+        <a href="defense.html">Защита</a>
+        <a href="lab.html">Лаборатория</a>
+        <a href="sos.html">Право и SOS</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Переключить цветовую тему" title="Сменить тему">
+          <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"/>
+            <line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+            <line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+          </svg>
+        </button>
+
+        <button id="burger-btn" class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav-menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <section class="hero">
+        <div class="eyebrow"><span class="eyebrow-dot"></span>Раздел 03 · Интерактивная лаборатория</div>
+        <h1>Проверь свои навыки <span class="gradient-text">на практике</span></h1>
+        <p class="lead">
+          Два локальных инструмента: анализатор математической энтропии паролей и тренажёр распознавания
+          современных мошеннических схем 2025–2026 годов.
+        </p>
+      </section>
+
+      <section class="section" style="margin-top: 20px;">
+        <div class="lab-panel">
+          <span class="badge badge-ok">Privacy by Design · 0 сетевых запросов</span>
+          <h2>1. Локальный анализатор энтропии пароля</h2>
+          <p style="color: var(--text-muted); margin: 0;">
+            Расчёт выполняется по формуле <span class="inline-code">E = L × log₂(N)</span> прямо в оперативной памяти браузера.
+            Введённая строка никуда не отправляется (можешь убедиться во вкладке Network в DevTools).
+          </p>
+
+          <div class="pwd-input-row">
+            <div class="pwd-input-wrap">
+              <input id="pwd-input" class="pwd-input" type="password" placeholder="Введи тестовый пароль или фразу..." autocomplete="off" spellcheck="false" aria-label="Поле для проверки стойкости пароля">
+              <button id="pwd-toggle" class="pwd-toggle" type="button">показать</button>
+            </div>
+            <button id="pwd-generate" class="btn btn-secondary" type="button">Сгенерировать (18 симв.)</button>
+          </div>
+
+          <div class="meter-bar" aria-hidden="true">
+            <div id="pwd-meter-fill" class="meter-fill"></div>
+          </div>
+
+          <div class="pwd-metrics">
+            <div class="metric-box">
+              <span class="metric-label">Оценка стойкости</span>
+              <span id="pwd-level" class="metric-val">Введите пароль</span>
+            </div>
+            <div class="metric-box">
+              <span class="metric-label">Энтропия (E)</span>
+              <span id="pwd-entropy" class="metric-val">0 бит</span>
+            </div>
+            <div class="metric-box">
+              <span class="metric-label">Мощность алфавита (N)</span>
+              <span id="pwd-pool" class="metric-val">0 симв.</span>
+            </div>
+            <div class="metric-box">
+              <span class="metric-label">Стойкость к перебору</span>
+              <span id="pwd-crack" class="metric-val">—</span>
+            </div>
+          </div>
+
+          <div id="pwd-chips" class="pwd-chips"></div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div id="scam-trainer" class="lab-panel">
+          <span class="badge badge-sky">Практикум · 10 реальных сценариев</span>
+          <h2>2. Тренажёр «Распознай скам»</h2>
+          <p style="color: var(--text-muted); margin: 0 0 18px;">
+            Оцени каждую ситуацию: перед тобой реальное безопасное уведомление или современная уловка мошенников?
+          </p>
+
+          <div class="scam-meta">
+            <strong id="scam-counter" class="mono">Кейс 1 из 10</strong>
+            <span id="scam-score-live" class="mono" style="color: var(--accent-primary);">Верно: 0</span>
+          </div>
+
+          <div class="progress-track" aria-hidden="true">
+            <div id="scam-progress" class="progress-fill"></div>
+          </div>
+
+          <div id="scam-stage">
+            <div class="scam-message-box">
+              <div id="scam-channel" class="scam-channel"></div>
+              <p id="scam-text" class="scam-text"></p>
+            </div>
+
+            <div class="scam-actions">
+              <button id="btn-safe" class="btn btn-ok" type="button">✓ Безопасно</button>
+              <button id="btn-scam" class="btn btn-danger" type="button">⚠ Мошенники</button>
+            </div>
+
+            <div id="scam-feedback" class="scam-feedback" role="status" aria-live="polite">
+              <p id="scam-feedback-title" class="scam-feedback-title"></p>
+              <ul id="scam-flags" class="scam-flags"></ul>
+              <p id="scam-explain" class="scam-explain"></p>
+              <button id="btn-next-case" class="btn btn-primary" type="button">Следующий кейс →</button>
+            </div>
+          </div>
+
+          <div id="scam-result" class="scam-result">
+            <span class="badge badge-ok" style="margin: 0 auto 10px;">Тренажёр завершён</span>
+            <div id="scam-final-score" class="result-score"></div>
+            <h3 id="scam-final-rank"></h3>
+            <p id="scam-final-text" style="color: var(--text-muted); max-width: 560px; margin: 0 auto 22px;"></p>
+            <button id="btn-restart-scam" class="btn btn-primary" type="button">Пройти ещё раз</button>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span><strong>КиберКомпас</strong> · Индивидуальный проект по информационной безопасности (2026)</span>
+      <span class="mono">Privacy by Design · 0 трекеров · 100% локально</span>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="КиберКомпас — интерактивный портал по информационной безопасности 2025–2026 гг.">
+  <title>Главная — КиберКомпас</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="КиберКомпас — На главную">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            <polygon points="12 8 14.2 12 12 16 9.8 12 12 8"/>
+          </svg>
+        </span>
+        <span>КиберКомпас</span>
+      </a>
+
+      <nav id="nav-menu" class="nav-links" aria-label="Основная навигация">
+        <a href="index.html">Главная</a>
+        <a href="threats.html">Угрозы 2025–2026</a>
+        <a href="defense.html">Защита</a>
+        <a href="lab.html">Лаборатория</a>
+        <a href="sos.html">Право и SOS</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Переключить цветовую тему" title="Сменить тему">
+          <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"/>
+            <line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+            <line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+          </svg>
+        </button>
+
+        <button id="burger-btn" class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav-menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <section class="hero">
+        <div class="eyebrow"><span class="eyebrow-dot"></span>Цифровая гигиена · 2025–2026</div>
+        <h1>Ориентируйся в сети <span class="gradient-text">без взломов и скама</span></h1>
+        <p class="lead">
+          «КиберКомпас» — интерактивный портал для школьников о реальных киберугрозах 2025–2026 годов:
+          ИИ-дипфейках, угоне Telegram, игровых стилерах, современных Passkeys и праве РФ.
+        </p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="lab.html">Открыть лабораторию →</a>
+          <a class="btn btn-secondary" href="threats.html">Изучить угрозы 2026</a>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-header">
+          <h2>Фундамент личной кибербезопасности</h2>
+          <p>Классическая триада ИБ в 2026 году работает только в связке с моделью Zero Trust и контролем цифрового следа.</p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card span-7">
+            <span class="badge badge-sky">Принцип Zero Trust</span>
+            <h3>Никому не доверяй по умолчанию — всегда проверяй</h3>
+            <p style="color: var(--text-muted); margin: 0;">
+              Даже если сообщение пришло с реального аккаунта друга, одноклассника или учителя, страница могла быть угнана,
+              а голосовое сообщение — клонировано нейросетью за 15 секунд. Любую срочную просьбу о деньгах или коде
+              перепроверяй обратным звонком по обычной сотовой сети.
+            </p>
+          </article>
+
+          <article class="bento-card span-5">
+            <span class="badge badge-ok">Privacy by Design</span>
+            <h3>Безопасен по архитектуре</h3>
+            <p style="color: var(--text-muted); margin: 0;">
+              На этом сайте нет трекеров, рекламы и серверной базы данных. Анализатор паролей и тренажёр
+              выполняют все расчёты локально прямо в твоём браузере.
+            </p>
+          </article>
+
+          <article class="bento-card span-4">
+            <span class="badge badge-indigo">ГОСТ Р 50922-2006 · CIA</span>
+            <h3>Триада ИБ</h3>
+            <ul class="clean-list">
+              <li><strong>Конфиденциальность:</strong> данные видит только владелец.</li>
+              <li><strong>Целостность:</strong> файлы и аккаунт не подменены.</li>
+              <li><strong>Доступность:</strong> доступ к сервисам без блокировок.</li>
+            </ul>
+          </article>
+
+          <article class="bento-card span-8">
+            <span class="badge badge-warn">Цифровой след и OSINT</span>
+            <h3>Что злоумышленники видят о тебе без взлома</h3>
+            <ul class="clean-list">
+              <li><strong>Активный след:</strong> одинаковые никнеймы в Telegram, Steam и ВК, открытые фото, геотеги и комментарии — позволяют за минуты собрать досье методами OSINT.</li>
+              <li><strong>Пассивный след:</strong> IP-адрес, cookies, цифровой отпечаток браузера и скрытые EXIF-метаданные в оригинальных фотографиях (модель смартфона, время и координаты съёмки).</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-header">
+          <h2>Разделы портала</h2>
+          <p>Переходи к нужной теме или сразу проверь себя на реальных сценариях мошенников.</p>
+        </div>
+
+        <div class="bento-grid">
+          <a class="bento-card card-link span-6" href="threats.html">
+            <span class="badge badge-danger">Раздел 01</span>
+            <h3>Угрозы 2025–2026 годов</h3>
+            <p style="color: var(--text-muted); margin: 0;">
+              ИИ-дипфейки, фейковые «кружочки», угон Telegram через голосования и QR, игровые инфостилеры (обход 2FA) и дропперство.
+            </p>
+            <span class="card-footer-link">Разобрать схемы →</span>
+          </a>
+
+          <a class="bento-card card-link span-6" href="defense.html">
+            <span class="badge badge-ok">Раздел 02</span>
+            <h3>Современная защита и чек-лист</h3>
+            <p style="color: var(--text-muted); margin: 0;">
+              Ключи доступа Passkeys (FIDO2), парольные фразы 15+ символов, TOTP вместо SMS, шифрованный DNS (DoH) и интерактивный чек-лист.
+            </p>
+            <span class="card-footer-link">Настроить защиту →</span>
+          </a>
+
+          <a class="bento-card card-link span-6" href="lab.html">
+            <span class="badge badge-sky">Раздел 03 · Интерактив</span>
+            <h3>Лаборатория: тренажёр и анализатор</h3>
+            <p style="color: var(--text-muted); margin: 0;">
+              10 реалистичных кейсов «Распознай скам» с разбором красных флагов + локальный калькулятор энтропии пароля.
+            </p>
+            <span class="card-footer-link">Запустить практикум →</span>
+          </a>
+
+          <a class="bento-card card-link span-6" href="sos.html">
+            <span class="badge badge-indigo">Раздел 04</span>
+            <h3>Право РФ и план «Первые 10 минут»</h3>
+            <p style="color: var(--text-muted); margin: 0;">
+              Новые законы 2024–2026 гг. (ФЗ № 420-ФЗ, ст. 272.1 УК РФ, база ЦБ РФ по дропперству) и пошаговый алгоритм при взломе.
+            </p>
+            <span class="card-footer-link">Открыть памятку SOS →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span><strong>КиберКомпас</strong> · Индивидуальный проект по информационной безопасности (2026)</span>
+      <span class="mono">Privacy by Design · 0 трекеров · 100% локально</span>
+    </div>
+  </footer>
+</body>
+</html>

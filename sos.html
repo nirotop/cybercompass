@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Обновлённые законы РФ по ИБ и пошаговый план действий при взломе.">
+  <title>Право и SOS — КиберКомпас</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="КиберКомпас — На главную">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            <polygon points="12 8 14.2 12 12 16 9.8 12 12 8"/>
+          </svg>
+        </span>
+        <span>КиберКомпас</span>
+      </a>
+
+      <nav id="nav-menu" class="nav-links" aria-label="Основная навигация">
+        <a href="index.html">Главная</a>
+        <a href="threats.html">Угрозы 2025–2026</a>
+        <a href="defense.html">Защита</a>
+        <a href="lab.html">Лаборатория</a>
+        <a href="sos.html">Право и SOS</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Переключить цветовую тему" title="Сменить тему">
+          <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"/>
+            <line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+            <line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+          </svg>
+        </button>
+
+        <button id="burger-btn" class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav-menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <section class="hero">
+        <div class="eyebrow"><span class="eyebrow-dot"></span>Раздел 04 · Право и экстренный протокол</div>
+        <h1>Законы РФ и план <span class="gradient-text">«Первые 10 минут»</span></h1>
+        <p class="lead">
+          Что делать прямо сейчас, если аккаунт всё-таки взломали или ты столкнулся с вымогательством,
+          и какие обновлённые нормы законодательства РФ защищают пользователей в 2025–2026 годах.
+        </p>
+      </section>
+
+      <section class="section" style="margin-top: 24px;">
+        <div class="section-header">
+          <h2>Алгоритм действий при взломе (первые 10 минут)</h2>
+          <p>Не паникуй — действуй строго по шагам, чтобы остановить атаку и не дать злоумышленнику закрепиться.</p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <div class="step-num">01</div>
+            <div>
+              <h3>Изоляция сессий</h3>
+              <p>Если доступ ещё сохранился — зайди в настройки безопасности (Telegram, ВК, Google, Steam) и нажми «Завершить все остальные сеансы».</p>
+            </div>
+          </article>
+
+          <article class="step-card">
+            <div class="step-num">02</div>
+            <div>
+              <h3>Смена пароля с чистого устройства</h3>
+              <p>Если на ПК был запущен подозрительный файл (стилер) — меняй пароли со смартфона. Обнови пароль везде, где он совпадал, и включи 2FA.</p>
+            </div>
+          </article>
+
+          <article class="step-card">
+            <div class="step-num">03</div>
+            <div>
+              <h3>Ревизия API-ключей и привязок</h3>
+              <p>Проверь подключённые сторонние приложения, ботов и особенно Steam Web API-ключ — отзови всё незнакомое.</p>
+            </div>
+          </article>
+
+          <article class="step-card">
+            <div class="step-num">04</div>
+            <div>
+              <h3>Оповещение и фиксация</h3>
+              <p>Предупреди друзей и родителей через другой канал, чтобы они не переводили деньги. Сохрани скриншоты переписки, ID, ссылки и время.</p>
+            </div>
+          </article>
+
+          <article class="step-card">
+            <div class="step-num">05</div>
+            <div>
+              <h3>Банк и полиция</h3>
+              <p>Скомпрометированную карту мгновенно заблокируй в приложении банка. При шантаже, доксинге или хищении средств — обратись с родителями в полицию.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-header">
+          <h2>Актуальная правовая база РФ (обновления 2024–2026 гг.)</h2>
+          <p>Знание законов помогает защитить свои права и уберегает от случайного вовлечения в киберпреступления.</p>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Закон / статья</th>
+                <th>Что регулирует и что нового</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>ФЗ № 152-ФЗ и ФЗ № 420-ФЗ</strong><br><span style="color: var(--text-muted); font-size: 0.85em;">вступил в силу в мае 2025 г.</span></td>
+                <td>Защита персональных данных. Введены кратно увеличенные и оборотные штрафы для компаний за утечки баз данных пользователей.</td>
+              </tr>
+              <tr>
+                <td><strong>Ст. 272.1 УК РФ (ФЗ № 421-ФЗ)</strong><br><span style="color: var(--text-muted); font-size: 0.85em;">введена в конце 2024 г.</span></td>
+                <td>Уголовная ответственность за незаконный сбор, хранение, передачу и использование персональных данных, а также создание и работу «ботов-пробивщиков».</td>
+              </tr>
+              <tr>
+                <td><strong>ФЗ № 161-ФЗ (база ФинЦЕРТ ЦБ РФ)</strong></td>
+                <td>Банки обязаны приостанавливать подозрительные переводы на 2 дня и блокировать счета и карты лиц из базы мошенников (включая дропперов).</td>
+              </tr>
+              <tr>
+                <td><strong>Ст. 187 и ст. 159 УК РФ</strong></td>
+                <td>Ответственность за неправомерный оборот средств платежей и соучастие в мошенничестве — применяется при передаче банковских карт мошенникам (дропперство).</td>
+              </tr>
+              <tr>
+                <td><strong>Ст. 272, 273 и 159.6 УК РФ</strong></td>
+                <td>Уголовная ответственность за взлом аккаунтов, создание/распространение вредоносного ПО (стилеров, вирусов) и компьютерное мошенничество.</td>
+              </tr>
+              <tr>
+                <td><strong>Ст. 137 и ст. 128.1 УК РФ</strong></td>
+                <td>Защита неприкосновенности частной жизни и защита от клеветы — правовой инструмент против доксинга, слива личных фото и кибербуллинга.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout callout-ok">
+          <p class="callout-title">Как правильно сохранить доказательства для обращения в полицию?</p>
+          <p>
+            Не удаляй переписку и не спеши блокировать вымогателя до фиксации данных: сделай скриншоты, на которых видны
+            дата, время, текст угроз, <span class="inline-code">@username</span> и числовой ID аккаунта злоумышленника,
+            а также реквизиты (номера телефонов/карт), куда просят перевести деньги.
+          </p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span><strong>КиберКомпас</strong> · Индивидуальный проект по информационной безопасности (2026)</span>
+      <span class="mono">Privacy by Design · 0 трекеров · 100% локально</span>
+    </div>
+  </footer>
+</body>
+</html>
